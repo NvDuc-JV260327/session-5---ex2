@@ -1,0 +1,18 @@
+.item-list {
+  list-style: none;
+  padding: 0;
+  width: 300px;
+}
+
+.item-list li {
+  background-color: #c0c0c0;
+  color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.item-list li:hover {
+  background-color: #666666;
+}
